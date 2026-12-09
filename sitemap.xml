@@ -1,8 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://gokulrajk.vercel.app/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <loc>https://gokul262005.github.io/Gokulraj-K/</loc>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gokul262005.github.io/Gokulraj-K/photo.jpg</image:loc>
+      <image:title>Gokul Raj K - Computer Science Postgraduate &amp; IT Fresher</image:title>
+    </image:image>
   </url>
 </urlset>

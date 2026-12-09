@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gokulrajk.vercel.app/sitemap.xml
+Sitemap: https://gokul262005.github.io/Gokulraj-K/sitemap.xml
